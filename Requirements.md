@@ -1,6 +1,6 @@
-. Requirements
+## . Requirements
 
-Functional requirements
+### Functional requirements
 
 The system shall allow a member to view book details.
 
@@ -18,7 +18,7 @@ The system shall keep track of how many books a member has borrowed.
 
 The system shall display whether a book is available or borrowed.
 
-Non-functional requirements
+### Non-functional requirements
 
 The system shall be implemented in C++ using object-oriented principles.
 
