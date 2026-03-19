@@ -74,7 +74,7 @@ This demonstrates inheritance and allows polymorphism through the overridden `di
 - **Polymorphism** through overriding `displayUser()`
 - **Modularity** through separate classes with specific responsibilities
 
-<img width="701" height="851" alt="Untitled Diagram drawio" src="https://github.com/user-attachments/assets/936f4007-0486-4ead-8fb6-b1445472154f" />
+<img width="702" height="851" alt="Untitled Diagram drawio (1)" src="https://github.com/user-attachments/assets/06ef458a-019e-43e1-9f23-4dcbb320c3be" />
 
 ## Summary
 Version 2 of the class diagram provides a more complete and realistic Smart Library System design by separating responsibilities across multiple interacting classes.
