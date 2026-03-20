@@ -202,8 +202,9 @@ ELSE IF book status is "Available"
 ELSE
     DISPLAY unavailable message
 ENDIF
-
+```
 ### Return Book
+```
 IF book status is "Borrowed"
     SET book status to "Available"
     DECREMENT borrowedBooks
